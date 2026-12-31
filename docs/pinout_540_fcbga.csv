@@ -1,0 +1,42 @@
+Zone,Ball_Range,Ball_Count,Signal_Group,Voltage_Rail,Function_Description
+North_Edge,A2-A9,8,DDR_A_DQ[0:7],1.1V_LPDDR4X,Channel A Lower Byte Data Bus
+North_Edge,B2-B9,8,DDR_A_DQ[8:15],1.1V_LPDDR4X,Channel A Upper Byte Data Bus
+North_Edge,C2-C3,2,DDR_A_DQS0_P/N,1.1V_Diff,Channel A Lower Byte Differential Strobe
+North_Edge,C5-C6,2,DDR_A_DQS1_P/N,1.1V_Diff,Channel A Upper Byte Differential Strobe
+North_Edge,C4_C7,2,DDR_A_DMI[0:1],1.1V_LPDDR4X,Channel A Data Mask / Inversion
+North_Edge,D2-D7,6,DDR_A_CA[0:5],1.1V_LPDDR4X,Channel A Command / Address Bus
+North_Edge,E2-E6,5,DDR_A_CK_P/N_CKE_CS_RST,1.1V_LPDDR4X,Channel A Differential Clock & Control
+North_Edge,A16-A23,8,DDR_B_DQ[0:7],1.1V_LPDDR4X,Channel B Lower Byte Data Bus
+North_Edge,B16-B23,8,DDR_B_DQ[8:15],1.1V_LPDDR4X,Channel B Upper Byte Data Bus
+North_Edge,C18-C19,2,DDR_B_DQS0_P/N,1.1V_Diff,Channel B Lower Byte Differential Strobe
+North_Edge,C21-C22,2,DDR_B_DQS1_P/N,1.1V_Diff,Channel B Upper Byte Differential Strobe
+North_Edge,C20_C23,2,DDR_B_DMI[0:1],1.1V_LPDDR4X,Channel B Data Mask / Inversion
+North_Edge,D18-D23,6,DDR_B_CA[0:5],1.1V_LPDDR4X,Channel B Command / Address Bus
+North_Edge,E18-E22,5,DDR_B_CK_P/N_CKE_CS_RST,1.1V_LPDDR4X,Channel B Differential Clock & Control
+North_Edge,A10-E17_Edges,50,VDDQ_DDR_/_VSS,1.1V_/_0V,Dedicated DDR I/O Power & Return Ground Shield
+West_Edge,G1-K2,8,ADC[0:3]_IN_P/N,0-3.3V_Analog,4x Simultaneous 16-Bit SAR ADC Differential Inputs (20 kSPS)
+West_Edge,L1-L3,3,VDDA_ADC_/_VREF_P_/_VSSA,3.3V/2.5V/0V,Isolated Analog Power & Precision Voltage Reference
+West_Edge,M1-N4,8,PHASE_OUT[0:7],3.3V_CMOS,Hardware 1.000 ms Phase Select Bus (Phases 0-7)
+West_Edge,P1-R4,8,PHASE_OUT[8:15],3.3V_CMOS,Hardware 1.000 ms Phase Select Bus (Phases 8-15)
+West_Edge,T1-T2,2,SAMPLE_TRIG_OUT_/_EXT_SYNC,3.3V_CMOS,20 kSPS (50 us) Hardware Synchronization Strobe
+West_Edge,T3-W4,16,RT_PIO[0:15],3.3V_CMOS,Deterministic 32-Bit Real-Time Arduino Core PIO Pins
+West_Edge,G3-W6_Guard,35,VSSA_GUARD_/_VSS,0V_GND,Analog/Digital Guard Ring Shield Wall
+East_Edge,G23-H24,4,PCIE_TX0/RX0_P/N,CML_Diff,PCIe 3.0 Lane L0 (NVMe Primary x2)
+East_Edge,J23-K24,4,PCIE_TX1/RX1_P/N,CML_Diff,PCIe 3.0 Lane L1 (NVMe Primary x2)
+East_Edge,L23-M24,4,PCIE_TX2/RX2_P/N,CML_Diff,PCIe 3.0 Lane L2 (Dedicated M.2 Wi-Fi 6E 6 GHz)
+East_Edge,N23-P24,4,PCIE_TX3/RX3_P/N,CML_Diff,PCIe 3.0 Lane L3 (Auxiliary High-Speed Expansion)
+East_Edge,R23-R24,2,PCIE_REFCLK_P/N,HCSL_Diff,100 MHz PCIe 3.0 Reference Clock
+East_Edge,T21-U22,6,USB0_SSTX/RX_/_DP/DM,Diff,USB 3.2 Gen 1 (5 Gbps) + USB 2.0 Port 0
+East_Edge,U23-V24,6,USB1_SSTX/RX_/_DP/DM,Diff,USB 3.2 Gen 1 + USB 2.0 Port 1 (Wi-Fi 6E BT Link)
+East_Edge,V19-W24,8,HDMI0_TX[0:2]_/_CLK_P/N,TMDS_Diff,Primary 4K60 Display Output Interface
+East_Edge,P19-U20,8,HDMI1_TX[0:2]_/_CLK_P/N,TMDS_Diff,Secondary 4K60 Display Output Interface
+East_Edge,G19-R22_Power,38,VDD_SERDES_/_DDC_/_VSS,0.85V/1.8V/0V,SerDes Analog Supplies & HDMI DDC/CEC/HPD
+South_Edge,AA2-AB7,14,RGMII_TXD/RXD[0:3]_CTRL_MDIO,1.8V/3.3V,Native On-Die Gigabit Ethernet MAC (Zero RP1 Hop)
+South_Edge,AC2-AC11,10,SD0_CLK_/_CMD_/_DAT[0:7],1.8V/3.3V,SDIO 3.0 / eMMC 5.1 Primary Linux Boot Storage
+South_Edge,AD2-AD10,9,SYS_XTAL_/_POR_N_/_JTAG,1.8V/3.3V,25 MHz Master Crystal & RISC-V JTAG Debug
+South_Edge,AA12-AC19,32,ARDUINO_GPIO[0:31],3.3V_CMOS,AMD-AVS Virtual RP1 Compatible GPIO / SPI0 / I2C0 / PWM
+South_Edge,AA1-AD23_Power,47,VDD_IO_/_VSS,3.3V/1.8V/0V,South Edge Peripheral Power & Ground Return
+Center_Core,G7-W10,36,VDD_CORE,0.85V,Core Supply (4x RV64GCV + 2x RV32 RT + 4K60 Decoder)
+Center_Core,G15-W18,24,VDD_SRAM,0.90V,SRAM Supply (1.75 MiB L2 + Dual-Port Phase + Video Buffers)
+Center_Core,F3-Y22,40,VDD_IO_RING,3.3V/1.8V,Peripheral I/O Ring & Fractional PLL Supplies
+Center_Core,L11-R14,48,VSS_THERMAL_SLUG,0.0V_GND,Direct Die-Attach Thermal & Ground Slug (Under 3.43x3.43mm Die)
